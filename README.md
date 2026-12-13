@@ -1,16 +1,27 @@
-# 💫 About Me:
-🔭 I’m currently working on developing my technical skills.<br>👯 I’m looking to collaborate on web based projects. <br>🌱 I’m currently working at [Addis Software](https://addissoftware.com).<br>💬 Ask me about anything related to Technology, Linux and Programming. 
+### hey, I'm Muhammed 👋
 
+I build web & mobile apps, and fix what breaks.
+Full-stack developer at [Swenetix](https://swenetix.com), Addis Ababa, Ethiopia.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mtjeth/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://medium.com/@mtjeth) [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/mtjeth) 
+```text
+$ neofetch
+mtj@cachyos
+-----------
+OS:     CachyOS (for now)
+WM:     niri
+Shell:  zsh
+Uptime: on Linux since 2017, ever since I fled Windows
+Stack:  TypeScript · React · Node · Kotlin · Docker
+Into:   tech & making things
+```
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mtjeth&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=mtjeth&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mtjeth&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+**What I do**
 
----
-[![](https://visitcount.itsvg.in/api?id=mtjeth&icon=0&color=3)](https://visitcount.itsvg.in)
+- **Web:** fast, accessible front-ends with React and TypeScript
+- **Mobile:** cross-platform with React Native, and native Android with Kotlin
+- **Backend:** APIs and services with Node
+- **DevOps:** infrastructure, CI/CD, and keeping it all running
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Find me**
+
+[mtjeth.com](https://mtjeth.com) · [LinkedIn](https://www.linkedin.com/in/mtjeth/) · [Telegram](https://t.me/mtjeth) · [email](mailto:mtjeth@gmail.com)
